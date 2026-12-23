@@ -1,0 +1,37 @@
+.welcome-page { min-height: 100svh; position: relative; overflow: hidden; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.9), transparent 49%), linear-gradient(145deg, #fff7f2, #f8dce4 58%, #f8e9df); }
+.loading-screen, .pin-screen { width: 100%; min-height: 100svh; padding: 36px 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; z-index: 1; text-align: center; animation: welcome-in .8s ease both; }
+.loading-orbit { width: 76px; height: 76px; border: 1px solid rgba(204, 123, 151, .35); border-radius: 50%; display: grid; place-items: center; position: relative; color: #d77f9d; animation: orbit-pulse 2.4s ease-in-out infinite; }
+.loading-orbit::before, .loading-orbit::after { position: absolute; content: ''; width: 6px; height: 6px; border-radius: 50%; background: #e6a5b7; }
+.loading-orbit::before { top: 4px; left: 14px; }.loading-orbit::after { bottom: 8px; right: 7px; }
+.loading-sparkle { position: absolute; right: -5px; top: 6px; color: #c49378; }
+.loading-kicker { color: #ac7185; font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; margin: 26px 0 12px; }
+.loading-screen h1, .pin-card h1 { margin: 0; color: #684653; font: 400 clamp(38px, 8vw, 61px)/1.12 var(--serif); letter-spacing: -.035em; }
+.loading-screen h1 em, .pin-card h1 em { color: #c67993; font-weight: 400; }
+.loading-track { width: min(270px, 75vw); height: 3px; margin-top: 32px; border-radius: 8px; background: rgba(202, 137, 157, .2); overflow: hidden; }
+.loading-track span { display: block; width: 100%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #e8adba, #b85e7d); transform: scaleX(0); transform-origin: left; animation: loading-fill 2.35s cubic-bezier(.5,0,.2,1) forwards; }
+.loading-note { color: #a78d94; font: 13px var(--serif); margin-top: 16px; }
+.loading-bottom-heart { position: absolute; bottom: 34px; color: #b78b96; font-size: 10px; letter-spacing: .12em; }
+.pin-screen { animation: welcome-in .65s cubic-bezier(.2,.7,.2,1) both; }
+.pin-card { width: min(100%, 390px); }
+.pin-lock { display: grid; place-items: center; width: 48px; height: 48px; margin: 0 auto 19px; border-radius: 50%; color: #c57591; background: rgba(255,255,255,.58); border: 1px solid rgba(213, 160, 177, .4); }
+.pin-card .loading-kicker { margin: 0 0 11px; }
+.pin-card h1 { font-size: clamp(34px, 7vw, 47px); }
+.pin-description { color: #a88c94; font-size: 13px; margin-top: 12px; }
+.pin-dots { height: 47px; display: flex; justify-content: center; align-items: center; gap: 14px; margin: 20px auto 9px; }
+.pin-dots span { width: 14px; height: 14px; display: grid; place-items: center; border: 1px solid #d5a5b3; border-radius: 50%; color: #c46c8a; font-size: 10px; transition: background .2s, transform .2s; }
+.pin-dots span.filled { background: #fff; transform: scale(1.08); border-color: #c46c8a; }
+.pin-keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; max-width: 280px; margin: 18px auto 17px; }
+.pin-keypad button { height: 48px; border: 1px solid rgba(217, 171, 183, .44); border-radius: 13px; color: #715661; background: rgba(255, 255, 255, .53); font-size: 17px; cursor: pointer; transition: transform .17s, background .17s, border-color .17s; }
+.pin-keypad button:hover { transform: translateY(-2px); border-color: #cf91a5; background: white; }
+.pin-keypad button:active { transform: scale(.96); }
+.pin-keypad .keypad-muted { color: #b07d8d; font-size: 13px; }
+.pin-submit { width: min(100%, 280px); }
+.pin-footer { color: #af929a; font: italic 12px var(--serif); margin-top: 17px; }
+.pin-error { color: #ad4b6c; min-height: 18px; font-size: 12px; margin: 0; }
+.pin-shake { animation: pin-shake .36s ease; }
+.pin-unlocking { animation: unlock-away .65s ease forwards; }
+@keyframes loading-fill { 0% { transform: scaleX(0); } 85% { transform: scaleX(.9); } 100% { transform: scaleX(1); } }
+@keyframes orbit-pulse { 50% { transform: scale(1.06); box-shadow: 0 0 35px rgba(212, 130, 157, .2); } }
+@keyframes welcome-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pin-shake { 25% { transform: translateX(-8px); } 50% { transform: translateX(8px); } 75% { transform: translateX(-5px); } }
+@keyframes unlock-away { to { opacity: 0; transform: scale(1.04); filter: blur(5px); } }
