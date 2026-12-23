@@ -3,7 +3,7 @@ const birthdayContent = {
   yourName: 'Dari arya yang selalu menyayangi fara',
   pin: '251204',
   relationshipStartDate: '',
-  birthdayGreeting: 'Hari ini dunia terasa lebih indah, karena hari ini adalah harimu.',
+  birthdayGreeting: 'Hari ini dunia terasa lebih indah, karena hari ini adalah hari Fara.',
   loveLetter: [
     'Haloo sayangggkuu cintaaakuu,',
     'Selamat ulang tahun, sayang cinta cantik gemes. Terima kasih sudah hadir dan membuat hari-hari biasa terasa punya warna yang berbeda. Hal-hal kecil bersamamu selalu menjadi bagian yang paling ingin kusimpan.',
